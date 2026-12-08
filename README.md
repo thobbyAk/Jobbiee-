@@ -66,13 +66,17 @@ Open `resume/profile.md` and replace all the placeholders with your information:
 
 The ResumeNext MCP server checks your resume against the job description using an ATS-style scoring system. This catches missing keywords and format issues before you submit.
 
-**To add it to Claude Code:**
+**Skip this step if:** You already have ResumeNext connected in your Claude Code setup (check with `claude-code mcp list`).
+
+**To add it to Claude Code (one-time setup):**
 
 ```bash
 claude-code mcp add resumesnext
 ```
 
 (Instructions: https://github.com/resumesnext/mcp-resumesnext)
+
+**Note:** The agent can still generate resumes without ResumeNext — Step 6a (ATS scoring) will simply be skipped, so you won't get real-time feedback on keyword coverage, but your applications will still work.
 
 ### 5. Start Claude Code in This Directory
 
