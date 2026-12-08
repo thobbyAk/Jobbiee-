@@ -1,0 +1,25 @@
+# Personal data — do not commit
+/output/
+/resume/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE & editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.env
+.env.local
+
+# Node (if using npm in workflows)
+node_modules/
+package-lock.json
+yarn.lock
+
+# OS temp files
+Thumbs.db
