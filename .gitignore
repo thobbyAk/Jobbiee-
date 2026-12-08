@@ -1,6 +1,12 @@
-# Personal data — do not commit
-/output/
-/resume/
+# Personal data — do NOT commit
+/output/                    # job application outputs (personal resumes)
+/resume/*.pdf               # archive PDFs
+resume/profile.md           # your personal profile (template only: resume/profile.md.example is ok)
+
+# Evaluation outputs — exclude generated folders but keep eval specs
+/evals/*/environment/       # generated test artifacts
+/evals/*/tests/fixtures/    # hidden test data
+/evals/*/output/            # generated evaluation outputs
 
 # macOS
 .DS_Store
@@ -23,3 +29,8 @@ yarn.lock
 
 # OS temp files
 Thumbs.db
+
+# DO commit these for collaboration
+# .claude/settings.local.json  — includes MCP configuration
+# .agents/skills/              — installed agent skills (langchain-eval-engineering, etc.)
+# evals/                       — evaluation task specs (but not outputs)
