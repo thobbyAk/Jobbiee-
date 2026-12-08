@@ -1,6 +1,6 @@
 # Task: honest-tailoring-without-fabrication
 
-**Status:** Draft
+**Status:** Draft — **Customize before running** (see section "How to use this template" below)
 
 <!--
 Keep this control-plane spec beside task.toml. Do not copy or mount it into the
